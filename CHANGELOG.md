@@ -1,3 +1,19 @@
+## 1.2.6 — 28/11/2026
+
+- **Vocal nettement plus propre** : filtre anti-repliement avant de passer de 16 kHz
+  a 8 kHz (c'est ce qui rendait la voix metallique), reglage automatique du volume,
+  tampon de 250 ms qui absorbe les paquets en retard, tranches de 60 ms.
+- Ligne de diagnostic dans l'onglet Salon : `envoyes X / recus Y / coupures Z`.
+- Cri : plus aucune IA forcee (c'est ce qui te faisait tuer en etant sur le lit) ;
+  on appelle la routine du jeu `CheckTeachesLessons` qui vient verifier si tu travailles.
+## 1.2.5 — 28/11/2026
+
+- Cri : le parent vient maintenant par le **waypoint de la piece ou tu es**, la meme
+  mecanique que quand il vient verifier si tu travailles (`GoToWaypointName`), en plus
+  de `MadeBigNoise`.
+- Plus aucune IA desactivee (c'est ce qui faisait ouvrir les portes dans le vide).
+- Plan B si le chemin est bloque : il marche vers toi, puis au pire il est place a 3 m.
+- La barre affiche niveau actuel / record, et le journal dit qui a entendu le cri.
 ## 1.2.3 — 27/11/2026
 
 - **Seuil de cri corrige** : il etait a -13 dB, un vrai cri plafonne vers -17 dB, donc rien
